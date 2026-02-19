@@ -28,7 +28,7 @@ kubectl port-forward svc/argocd-server -n argocd 8080:443
 
 ### 3. Créer le dépôt GitHub
 - Créez un dépôt public `tp-gitops-config`
-- Push le contenu de `manifests/` à la racine
+- Push le contenu de `manifests/` à la racine (les fichiers de ce dossier sont déjà prêts dans ce projet)
 
 ### 4. Créer l'application ArgoCD (interface)
 - **Application Name :** my-first-gitops-app
